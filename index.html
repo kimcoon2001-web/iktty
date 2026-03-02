@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的個人主頁</title>
+    <!-- 引入 Tailwind CSS 用於快速美化介面 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .profile-card {
+            backdrop-filter: blur(10px);
+            background-color: rgba(255, 255, 255, 0.9);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- 導覽列 -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <div class="max-w-5xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="font-bold text-xl text-indigo-600">MyProfile</div>
+            <div class="space-x-4">
+                <a href="#about" class="hover:text-indigo-500 transition">關於我</a>
+                <a href="#skills" class="hover:text-indigo-500 transition">技能</a>
+                <a href="#contact" class="hover:text-indigo-500 transition">聯絡</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄區塊 (首頁視覺) -->
+    <header class="h-screen flex items-center justify-center gradient-bg text-white px-4">
+        <div class="text-center">
+            <div class="mb-6 inline-block p-2 rounded-full bg-white/20">
+                <!-- 這裡可以替換成你的頭像圖片連結 -->
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" alt="頭像" class="w-32 h-32 rounded-full border-4 border-white shadow-lg">
+            </div>
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">你好，我是 [你的名字]</h1>
+            <p class="text-xl md:text-2xl opacity-90 mb-8">一位對生活充滿熱情的探索者 / 終身學習者</p>
+            <a href="#about" class="bg-white text-indigo-600 px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition shadow-lg">
+                了解更多
+            </a>
+        </div>
+    </header>
+
+    <!-- 關於我區塊 -->
+    <section id="about" class="py-20 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">關於我</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="rounded-2xl overflow-hidden shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80" alt="工作檯圖片">
+                </div>
+                <div>
+                    <p class="text-lg leading-relaxed mb-6">
+                        這裡可以寫一些你的自我介紹。例如：我目前在 [某某公司/學校] 服務，主要負責 [工作內容]。我喜歡在閒暇時間閱讀、旅行，或是鑽研一些新的技術。
+                    </p>
+                    <p class="text-lg leading-relaxed">
+                        雖然我對網頁設計還是個新手，但我對創造美好的事物充滿了好奇心。這是我的第一個個人網頁，記錄著我的成長點滴。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能區塊 -->
+    <section id="skills" class="py-20 bg-gray-100 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-12">我的專長</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="text-4xl mb-3">🎨</div>
+                    <h3 class="font-bold">平面設計</h3>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="text-4xl mb-3">✍️</div>
+                    <h3 class="font-bold">內容寫作</h3>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="text-4xl mb-3">📊</div>
+                    <h3 class="font-bold">數據分析</h3>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="text-4xl mb-3">📷</div>
+                    <h3 class="font-bold">攝影</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 聯絡區塊 -->
+    <section id="contact" class="py-20 px-4">
+        <div class="max-w-xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-8">保持聯絡</h2>
+            <p class="text-gray-600 mb-8">如果你有任何想交流的想法，歡迎透過電子郵件或社群媒體聯繫我！</p>
+            
+            <div class="flex justify-center space-x-6">
+                <a href="mailto:your-email@example.com" class="text-gray-500 hover:text-indigo-600 text-lg flex items-center">
+                    📧 Email
+                </a>
+                <a href="#" class="text-gray-500 hover:text-indigo-600 text-lg flex items-center">
+                    🔗 LinkedIn
+                </a>
+                <a href="#" class="text-gray-500 hover:text-indigo-600 text-lg flex items-center">
+                    📸 Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="py-8 border-t border-gray-200 text-center text-gray-500 text-sm">
+        <p>© 2024 [你的名字]. Built with ❤️ and HTML/Tailwind.</p>
+    </footer>
+
+    <script>
+        // 簡單的點擊連結平滑滾動處理
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
